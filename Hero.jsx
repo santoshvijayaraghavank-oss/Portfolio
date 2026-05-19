@@ -1,0 +1,1 @@
+export default function Hero(){return(<div className="glass"><h1>Santosh Kumar</h1><p>Project Manager</p></div>)}

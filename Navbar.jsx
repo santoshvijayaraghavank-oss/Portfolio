@@ -1,0 +1,1 @@
+export default function Navbar(){return(<div className="glass"><a href="#">Home</a></div>)}

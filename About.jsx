@@ -1,0 +1,1 @@
+export default function About(){return(<div className="glass"><p>12+ years delivering enterprise projects</p></div>)}
